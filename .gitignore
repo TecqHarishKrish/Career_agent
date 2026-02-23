@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+*.env
+
+# Database (ephemeral on Render free tier)
+*.db
+*.sqlite3
+
+# Debug/utility scripts (not needed in production)
+dump_main.py
+main_dump.txt
+db_dump.txt
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
